@@ -4,7 +4,7 @@
 </p>
  
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1100&color=38BDF8&center=true&vCenter=true&width=760&height=50&lines=Hi+there%2C+I%27m+Pasindu+%F0%9F%91%8B;Electronic+%26+Telecommunication+Engineering+Undergraduate;BIT+Undergraduate+at+UCSC;Building+smart+IoT+%26+AI+systems;Exploring+5G%2F6G+%26+network+intelligence" alt="Typing intro" />
+  <img src="./assets/robo.gif" alt="Robo says hello" width="860" />
 </p>
  
 <p align="center">
