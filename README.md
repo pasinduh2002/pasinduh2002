@@ -9,7 +9,6 @@ Electronic & Telecommunication Engineering Undergraduate | BIT Undergraduate at 
 Telecommunications • Artificial Intelligence • Embedded Systems • IoT • Software Engineering • Cybersecurity
 </p>
 
-
 ---
 
 ## About Me
