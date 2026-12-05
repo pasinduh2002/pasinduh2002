@@ -2,12 +2,9 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:2c5364&height=260&section=header&text=Pasindu%20Harsha&fontSize=62&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Telecom%20%E2%80%A2%20AI%20%E2%80%A2%20Embedded%20%E2%80%A2%20IoT&descSize=20&descAlignY=60" alt="Pasindu Harsha" />
 </p>
- 
 <p align="center">
   <img src="./assets/robo.gif" alt="Robo says hello" width="860" />
 </p>
-
-
 <p align="center">
   <a href="https://www.linkedin.com/in/pasinduharsha/"><img src="https://img.shields.io/badge/LinkedIn-Pasindu%20Harsha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://leetcode.com/u/pasinduw-sketch"><img src="https://img.shields.io/badge/LeetCode-pasinduw--sketch-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
