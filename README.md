@@ -10,7 +10,6 @@
   <a href="https://leetcode.com/u/pasinduw-sketch"><img src="https://img.shields.io/badge/LeetCode-pasinduw--sketch-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
   <a href="https://www.kaggle.com/pasinduharsha01"><img src="https://img.shields.io/badge/Kaggle-pasinduharsha01-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
 </p>
- 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Lilendra-Pasindu-Harsha&label=Profile%20views&color=2c5364&style=flat-square" alt="Profile views" />
   <img src="https://img.shields.io/github/followers/Lilendra-Pasindu-Harsha?label=Followers&style=flat-square&color=2c5364" alt="Followers" />
