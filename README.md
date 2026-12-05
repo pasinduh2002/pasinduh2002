@@ -17,7 +17,6 @@
   <img src="https://img.shields.io/github/followers/Lilendra-Pasindu-Harsha?label=Followers&style=flat-square&color=2c5364" alt="Followers" />
   <img src="https://img.shields.io/github/stars/Lilendra-Pasindu-Harsha?label=Stars&style=flat-square&color=2c5364" alt="Stars" />
 </p>
- 
 ---
  
 ## 🧑‍💻 Who Am I?
