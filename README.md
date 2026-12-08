@@ -77,7 +77,7 @@ mindmap
     <td align="center" width="260"><h3>📜</h3><b>TechXplore 2.0</b><br/><sub>Certification</sub></td>
   </tr>
 </table>
- 
+
 ---
  
 ## 🚀 Featured Projects
