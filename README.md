@@ -9,7 +9,7 @@ type=venom&color=0:0f2027,50:203a43,100:2c5364&height=260&section=header&text=Pa
 </p>
 <p align="center">
   <a href="https://www.linkedin.com/in/pasinduharsha/"><img src="https://img.shields.io/badge/LinkedIn-Pasindu%20Harsha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://leetcode.com/u/pasinduw-sketch"><img src="https://img.shields.io/badge/LeetCode-pasinduw--sketch-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
+  <a href="[https://leetcode.com/u/pasinduh2002/]"><img src="https://img.shields.io/badge/LeetCode-pasinduw--sketch-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
   <a href="https://www.kaggle.com/pasinduharsha01"><img src="https://img.shields.io/badge/Kaggle-pasinduharsha01-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
 </p>
 <p align="center">
