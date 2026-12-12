@@ -32,7 +32,7 @@
     <img src="https://img.shields.io/badge/LinkedIn-Pasindu%20Harsha-blue?style=for-the-badge&logo=linkedin">
   </a>
 
-  <a href="https://leetcode.com/u/pasinduw-sketch">
+  <a href="https://leetcode.com/u/pasinduh2002">
     <img src="https://img.shields.io/badge/LeetCode-Practice-orange?style=for-the-badge&logo=leetcode">
   </a>
 </p>
