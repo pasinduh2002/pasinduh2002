@@ -6,6 +6,7 @@
 
 <h3 align="center">
   Electronic & Telecommunication Engineering Undergraduate
+  Information Technology Undergraduate
 </h3>
 
 <p align="center">
