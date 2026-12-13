@@ -10,7 +10,7 @@
   <a href="https://www.linkedin.com/in/pasinduharsha"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn"/></a>
   <a href="https://leetcode.com/u/pasinduw-sketch"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
   <a href="mailto:pasinduharsha02@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://komarev.com/ghpvc/?username=Lilendra-Pasindu-Harsha&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=pasinduh2002&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views"/>
 </p>
  
 ## 👨‍💻 About Me
@@ -31,6 +31,11 @@
 - FTTH / GPON access networks (OLT, ONT, ODF)
 - Optical power measurement
 - Network troubleshooting, service assurance and fault analysis
+ 
+**Electronic Engineer Intern · SLT-Mobitel Digital Lab**
+ 
+- FPGA design
+- PCB design
  
 ## 🚀 Featured Projects
  
@@ -69,27 +74,28 @@
 </p>
  
 **Networking:** TCP/IP · VLAN · DHCP · DNS · NAT · Wireshark · Cisco Packet Tracer<br/>
-**Embedded:** ESP32 · STM32 · Arduino · UART · I2C · SPI
+**Embedded:** ESP32 · STM32 · Arduino · UART · I2C · SPI<br/>
+**Hardware:** FPGA Design · PCB Design
  
 ## 📊 GitHub Activity
  
 <p align="center">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=Lilendra-Pasindu-Harsha&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Lilendra-Pasindu-Harsha&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=pasinduh2002&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=pasinduh2002&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
 </p>
  
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Lilendra-Pasindu-Harsha&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+  <img src="https://streak-stats.demolab.com/?user=pasinduh2002&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 </p>
  
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Lilendra-Pasindu-Harsha&theme=tokyo-night&hide_border=true" alt="Activity graph" width="100%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pasinduh2002&theme=tokyo-night&hide_border=true" alt="Activity graph" width="100%"/>
 </p>
  
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lilendra-Pasindu-Harsha/Lilendra-Pasindu-Harsha/output/github-snake-dark.svg"/>
-    <img src="https://raw.githubusercontent.com/Lilendra-Pasindu-Harsha/Lilendra-Pasindu-Harsha/output/github-snake.svg" alt="Contribution snake"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pasinduh2002/pasinduh2002/output/github-snake-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/pasinduh2002/pasinduh2002/output/github-snake.svg" alt="Contribution snake"/>
   </picture>
 </p>
  
