@@ -72,7 +72,6 @@ class Pasindu:
 
 Pasindu().goal()
 ```
-
 ---
 
 # 📡 Industry Experience
