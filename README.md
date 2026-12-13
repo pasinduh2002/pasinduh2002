@@ -1,7 +1,8 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=240&section=header&text=Pasindu%20Harsha&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Telecom%20%7C%20AI%20%7C%20Embedded%20%7C%20IoT&descAlignY=58" alt="Pasindu Harsha" width="100%"/>
 </p>
- 
+
+
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&color=00C8FF&center=true&vCenter=true&width=700&lines=Electronic+%26+Telecom+Engineering+Undergraduate;BIT+Undergraduate+at+UCSC;Building+intelligent+connected+systems" alt="Typing intro"/>
 </p>
