@@ -93,10 +93,9 @@
 </p>
  
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pasinduh2002/pasinduh2002/output/github-snake-dark.svg"/>
-    <img src="https://raw.githubusercontent.com/pasinduh2002/pasinduh2002/output/github-snake.svg" alt="Contribution snake"/>
-  </picture>
+  <img src="https://raw.githubusercontent.com/pasinduh2002/pasinduh2002/output/tower.svg" alt="Cell tower linking my devices" width="100%"/>
+  <img src="https://raw.githubusercontent.com/pasinduh2002/pasinduh2002/output/scope.svg" alt="Contributions on an oscilloscope" width="100%"/>
+  <img src="https://raw.githubusercontent.com/pasinduh2002/pasinduh2002/output/robot.svg" alt="Robot scanning a PCB of contributions" width="100%"/>
 </p>
  
 <p align="center"><i>"Connecting the world, one signal at a time." 📡</i></p>
