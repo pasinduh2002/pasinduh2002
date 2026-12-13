@@ -65,21 +65,9 @@
       <code>C++</code> <code>Robotics</code>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📊 <a href="https://github.com/pasinduh2002/NetPulse">NetPulse</a></h3>
-      <p>Telecom call drop analysis to assess network quality.</p>
-      <code>Python</code> <code>Jupyter</code> <code>EDA</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🖼️ <a href="https://github.com/pasinduh2002/TrustRestore">TrustRestore</a></h3>
-      <p>Preliminary self-supervised, trust-aware framework for compound image restoration.</p>
-      <code>Python</code> <code>Deep Learning</code>
-    </td>
-  </tr>
 </table>
  
-**More:** [TracePort](https://github.com/pasinduh2002/TracePort) (network port scanner) · [MediLink API Hub](https://github.com/pasinduh2002/MediLink-Smart-Medical-API-Hub) (Ballerina) · [PneumoVision AI](https://github.com/pasinduh2002/PneumoVision_AI) (chest X-ray CNN) · [PasLang](https://github.com/pasinduh2002/paslang)
+**More:** [TracePort](https://github.com/pasinduh2002/TracePort) (network port scanner) · [PneumoVision AI](https://github.com/pasinduh2002/PneumoVision_AI) (chest X-ray CNN) 
  
 ## 🏆 Achievements
  
