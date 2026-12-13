@@ -88,9 +88,7 @@
   <img src="https://streak-stats.demolab.com/?user=pasinduh2002&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 </p>
  
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pasinduh2002&theme=tokyo-night&hide_border=true" alt="Activity graph" width="100%"/>
-</p>
+
  
 <p align="center">
   <img src="https://raw.githubusercontent.com/pasinduh2002/pasinduh2002/output/tower.svg" alt="Cell tower linking my devices" width="100%"/>
