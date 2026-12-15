@@ -6,7 +6,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&color=00C8FF&center=true&vCenter=true&width=700&lines=Electronic+%26+Telecom+Engineering+Undergraduate;BIT+Undergraduate+at+UCSC;Building+intelligent+connected+systems" alt="Typing intro"/>
 </p>
  
- 
 <p align="center">
   <a href="https://www.linkedin.com/in/pasinduharsha"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn"/></a>
   <a href="https://leetcode.com/u/pasinduh2002/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
