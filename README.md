@@ -69,11 +69,11 @@
 **More:** [TracePort](https://github.com/pasinduh2002/TracePort) (network port scanner) · [PneumoVision AI](https://github.com/pasinduh2002/PneumoVision_AI) (chest X-ray CNN) 
  
 ## 🏆 Achievements
- 
-- Best Innovation Award, BioFusion 2026 (HYGEIA)
+
+- Best Innovation Award, BioFusion 2026 (HYGEIA) 
+- Best Innovation Award, BioFusion 2026 (HYGEIA)[BioFusion winner](https://lnkd.in/p/gvBNjXat)
+- Top 15 Finalist, [Codemania Datathon](https://lnkd.in/p/gbrG6u3p0) (13th of 95 teams)
 - Top 12 Finalist, [GENESIZ '25](https://github.com/pasinduh2002/GENESIZ25-Spellbinders)
-- Top 15 Finalist, [Codemania Datathon](https://github.com/pasinduh2002/Code-mania-MedXHackers) (13th of 95 teams)
- 
 ## 🛠️ Tech Stack
  
 <p align="center">
