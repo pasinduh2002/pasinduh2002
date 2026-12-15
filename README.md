@@ -70,8 +70,8 @@
  
 ## 🏆 Achievements
 
-- Finalist,CodeRally 7.0 2026 
-- Best Innovation Award, BioFusion 2026 (HYGEIA) [BioFusion](https://lnkd.in/p/gvBNjXat)
+- Finalist, CodeRally 7.0 - 2026 
+- Best Innovation Award, BioFusion - 2026 (HYGEIA) [BioFusion](https://lnkd.in/p/gvBNjXat)
 - Top 15 Finalist, [Codemania Datathon](https://lnkd.in/p/gbrG6u3p0) (13th of 95 teams)
 - Top 12 Finalist, [GENESIZ '25](https://github.com/pasinduh2002/GENESIZ25-Spellbinders)
 ## 🛠️ Tech Stack
