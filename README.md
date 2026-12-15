@@ -70,8 +70,7 @@
  
 ## 🏆 Achievements
 
-- Best Innovation Award, BioFusion 2026 (HYGEIA) 
-- Best Innovation Award, BioFusion 2026 (HYGEIA)[BioFusion winner](https://lnkd.in/p/gvBNjXat)
+- Best Innovation Award, BioFusion 2026 (HYGEIA) [BioFusion winner](https://lnkd.in/p/gvBNjXat)
 - Top 15 Finalist, [Codemania Datathon](https://lnkd.in/p/gbrG6u3p0) (13th of 95 teams)
 - Top 12 Finalist, [GENESIZ '25](https://github.com/pasinduh2002/GENESIZ25-Spellbinders)
 ## 🛠️ Tech Stack
