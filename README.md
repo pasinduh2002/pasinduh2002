@@ -31,7 +31,7 @@
  
 - FTTH / GPON access networks (OLT, ONT, ODF)
 - Optical power measurement
-- Network troubleshooting, service assurance and fault analysis
+- Network troubleshooting, Service assurance and Fault analysis
  
 **Electronic Engineer Intern · SLT-Mobitel Digital Lab**
  
@@ -95,8 +95,6 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=pasinduh2002&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 </p>
- 
- 
  
 <p align="center">
   <img src="https://raw.githubusercontent.com/pasinduh2002/pasinduh2002/output/tower.svg" alt="Cell tower linking my devices" width="100%"/>
