@@ -100,7 +100,7 @@
   <img src="https://raw.githubusercontent.com/pasinduh2002/pasinduh2002/output/scope.svg" alt="Contributions on an oscilloscope" width="100%"/>
   <img src="https://raw.githubusercontent.com/pasinduh2002/pasinduh2002/output/robot.svg" alt="Robot scanning a PCB of contributions" width="100%"/>
 </p>
- 
+
 <p align="center"><i>"Connecting the world, one signal at a time." 📡</i></p>
  
 <p align="center">
