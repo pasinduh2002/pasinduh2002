@@ -83,7 +83,7 @@
 **Networking:** TCP/IP · VLAN · DHCP · DNS · NAT · Wireshark · Cisco Packet Tracer<br/>
 **Embedded:** ESP32 · STM32 · Arduino · UART · I2C · SPI<br/>
 **Hardware:** FPGA Design · PCB Design
- 
+
 ## 📊 GitHub Activity
 
 <p align="center">
