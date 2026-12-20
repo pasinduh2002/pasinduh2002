@@ -14,7 +14,7 @@
 </p>
 
 ## 👨‍💻 About Me
- 
+
 <img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding"/>
  
 - 🎓 BSc (Hons) Electronic & Telecommunication Engineering, KDU
